@@ -1,0 +1,28 @@
+<!doctype html>
+<html>
+<head>
+<title>Moja pierwsza strona</title>
+<meta charset="utf-8"/>
+<meta name="author" content="Kowalski"/>
+<meta name="keywords" content="sztuka, malarstwo"/>
+</head>
+<body>
+<h1>Światowe dzieła sztuki</h1>
+<h2>Dzieła sztuki antycznej</h2>
+<p>Do tego okresu zaliczamy dzieła powstałe od XII wieku p.n.e. do III wieku p.n.e.
+W wieku III p.n.e. pod względem artystycznym zaczął przewodzić Rzym. Przez wiele stuleci
+cywilizacja europejska wzorowała swoje dzieła na dokonaniach antyku i kładła nacisk na 
+przestrzeganie antycznych zasad i norm w sztuce.<br/>Mamy na myśli klasycyzm oświeceniowy,
+klasycyzm renesansowy oraz neoklasycznym.</p>
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Podstawa sztuki klasycznej 
+jest harmonia, równowaga, logika, spokój i piękno. Nie przedstawiono w sztuce klasycznej
+wartości negatywnych, takich jak starość czycierpienie. W przypadku postaci ludzkich istotna 
+była właściwa harmonia i prostota</P>
+<H2>Dzieła sztuki renesansu</h2>
+<hr/>
+<h2>Dzieła sztuki współczesnej</h2>
+<h3>Dzieła sztuki literackiej</h3>
+<h3>Dzieła sztuki malarskiej</h3>
+<h3>Dzieła sztuki muzycznej</h3>
+</body>
+</html>
